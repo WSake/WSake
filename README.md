@@ -1,15 +1,15 @@
 <div align="center">
 
   <!-- 动态打字效果(程序员字体/霓虹青,与贪吃蛇同色系) -->
-  <a href="https://github.com/WSake" target="_blank">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00F5FF&center=true&vCenter=true&width=620&height=70&size=28&lines=Hi!+I'm+WSake+%F0%9F%91%8B;LLM+Application+Engineer+%F0%9F%9A%80;Nice+to+meet+you!+%E2%98%95" width="620" height="70" />
+  <a href="https://github.com/Slientsake" target="_blank">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00F5FF&center=true&vCenter=true&width=620&height=70&size=28&lines=Hi!+I'm+Slientsake+%F0%9F%91%8B;LLM+Application+Engineer+%F0%9F%9A%80;Nice+to+meet+you!+%E2%98%95" width="620" height="70" />
   </a>
 
   <br/>
 
   <!-- 代码屏动图 -->
   <div>
-    <img src="https://cdn.jsdelivr.net/gh/WSake/WSake/assets/images/coding.gif" width="480" align="center" alt="WSake 敲代码" />
+    <img src="https://cdn.jsdelivr.net/gh/Slientsake/Slientsake/assets/images/coding.gif" width="480" align="center" alt="Slientsake 敲代码" />
   </div>
 
   <br/>
@@ -20,7 +20,7 @@
     <a href="https://space.bilibili.com/472159394" target="_blank"><img src="https://img.shields.io/badge/Bilibili-B站-ff69b4?style=for-the-badge&logo=bilibili&logoColor=white" /></a>&emsp;
     <a href="mailto:y852427@gmail.com"><img src="https://img.shields.io/badge/Email-Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>&emsp;
     <a href="https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzA4MTY0NDgxMg==&action=getalbum&album_id=4656241814189047811&scene=126&sessionid=#wechat_redirect" target="_blank"><img src="https://img.shields.io/badge/WeChat-公众号-07C160?style=for-the-badge&logo=wechat&logoColor=white" /></a>&emsp;
-    <img src="https://komarev.com/ghpvc/?username=WSake&label=Views&color=0e75b6&style=for-the-badge" alt="访问量统计" />
+    <img src="https://komarev.com/ghpvc/?username=Slientsake&label=Views&color=0e75b6&style=for-the-badge" alt="访问量统计" />
   </div>
 
 </div>
@@ -33,7 +33,7 @@
 <tr>
 <td>
 
-Hi, I'm **WSake** (Slientsake) 👋
+Hi, I'm **Slientsake** 👋
 
 - 🏢 Currently working as an **LLM Application Engineer**
 - 🔬 Exploring how to integrate **LLM Agents** into medical imaging analysis & clinical diagnosis
@@ -41,7 +41,7 @@ Hi, I'm **WSake** (Slientsake) 👋
 - 💡 *"We cannot solve our problems with the same thinking we used when we created them."* — Einstein
 
 > 📖 I used to share paper reading notes on my blog — there are many open-source projects that might help you!
-> [![CSDN](https://img.shields.io/badge/→_Slientsakke的学习笔记-blue?style=for-the-badge)](https://blog.csdn.net/weixin_49627776?type=blog)
+> [![CSDN](https://img.shields.io/badge/→_Slientsake的学习笔记-blue?style=for-the-badge)](https://blog.csdn.net/weixin_49627776?type=blog)
 
 </td>
 </tr>
@@ -86,16 +86,16 @@ Hi, I'm **WSake** (Slientsake) 👋
 
   <!-- 贪吃蛇动画 -->
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WSake/WSake/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/WSake/WSake/output/github-contribution-grid-snake.svg" />
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/WSake/WSake/output/github-contribution-grid-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Slientsake/Slientsake/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Slientsake/Slientsake/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Slientsake/Slientsake/output/github-contribution-grid-snake.svg" />
   </picture>
 
   <br/>
 
   <!-- GitHub 统计卡(commit/repo/review/PR/issue) -->
-  <a href="https://github.com/WSake">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=WSake&show_icons=true&hide_border=true&theme=radical" />
+  <a href="https://github.com/Slientsake">
+    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Slientsake&show_icons=true&hide_border=true&theme=radical" />
   </a>
 
 </div>
