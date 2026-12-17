@@ -16,6 +16,7 @@
 
   <!-- 社交徽标 -->
   <div align="center">
+    <a href="https://slientsake.github.io/" target="_blank"><img src="https://img.shields.io/badge/Blog-slientsake.github.io-00F5FF?style=for-the-badge&logo=hexo&logoColor=white&labelColor=0d1117" alt="个人博客" /></a>&emsp;
     <a href="https://blog.csdn.net/weixin_49627776?type=blog" target="_blank"><img src="https://img.shields.io/badge/CSDN-博客-FC5230?style=for-the-badge&logo=csdn&logoColor=white" /></a>&emsp;
     <a href="https://space.bilibili.com/472159394" target="_blank"><img src="https://img.shields.io/badge/Bilibili-B站-ff69b4?style=for-the-badge&logo=bilibili&logoColor=white" /></a>&emsp;
     <a href="mailto:y852427@gmail.com"><img src="https://img.shields.io/badge/Email-Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>&emsp;
@@ -40,12 +41,31 @@ Hi, I'm **Slientsake** 👋
 - 📍 Based in **Hangzhou, Zhejiang**
 - 💡 *"We cannot solve our problems with the same thinking we used when we created them."* — Einstein
 
-> 📖 I used to share paper reading notes on my blog — there are many open-source projects that might help you!
-> [![CSDN](https://img.shields.io/badge/→_Slientsake的学习笔记-blue?style=for-the-badge)](https://blog.csdn.net/weixin_49627776?type=blog)
+> 📖 我在 **个人博客** 持续更新大模型与 Agent 工程的笔记、教程和前沿解读，欢迎来逛：
+> [![Blog](https://img.shields.io/badge/→_Slientsake_的博客-00F5FF?style=for-the-badge&logo=hexo&logoColor=white&labelColor=0d1117)](https://slientsake.github.io/)
+> [![CSDN](https://img.shields.io/badge/→_CSDN_学习笔记-FC5230?style=for-the-badge&logo=csdn&logoColor=white)](https://blog.csdn.net/weixin_49627776?type=blog)
 
 </td>
 </tr>
 </table>
+
+---
+
+## 📝 Blog
+
+<p align="center">
+  <a href="https://slientsake.github.io/" target="_blank"><img src="https://img.shields.io/badge/→_进入博客-slientsake.github.io-00F5FF?style=for-the-badge&logo=hexo&logoColor=white&labelColor=0d1117" alt="Blog" /></a>&emsp;
+  <a href="https://slientsake.github.io/archives/" target="_blank"><img src="https://img.shields.io/badge/归档-Archives-7C3AED?style=for-the-badge&logoColor=white&labelColor=0d1117" alt="Archives" /></a>&emsp;
+  <a href="https://slientsake.github.io/categories/" target="_blank"><img src="https://img.shields.io/badge/分类-Categories-F472B6?style=for-the-badge&logoColor=white&labelColor=0d1117" alt="Categories" /></a>&emsp;
+  <a href="https://slientsake.github.io/tags/" target="_blank"><img src="https://img.shields.io/badge/标签-Tags-FB923C?style=for-the-badge&logoColor=white&labelColor=0d1117" alt="Tags" /></a>
+</p>
+
+> 从 **Transformer 原理、训练与微调、推理与部署**，到 **RAG、上下文工程、工具调用与多智能体（Agent）系统**，持续更新大模型前沿解读与实战教程。
+
+**🆕 最新文章**（每日自动同步自博客 [RSS](https://slientsake.github.io/atom.xml)）
+
+<!-- BLOG-POST-LIST:START -->
+<!-- BLOG-POST-LIST:END -->
 
 ---
 

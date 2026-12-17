@@ -1,0 +1,33 @@
+name: Latest blog posts
+
+on:
+  schedule:
+    # 每天 01:30 UTC（北京时间 09:30）从博客 Atom 源同步最新文章到 README
+    - cron: "30 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme-with-blog:
+    name: Update README with latest blog posts
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Sync latest posts from slientsake.github.io/atom.xml
+        uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          feed_list: "https://slientsake.github.io/atom.xml"
+          max_post_count: 8
+          readme_path: ./README.md
+          template: "- [$title]($url) <sub>$date</sub>$newline"
+          date_format: "yyyy-mm-dd"
+          retry_count: 3
+          retry_wait_time: 5
+          enable_keepalive: false
+          commit_message: "chore: sync latest blog posts"
+          committer_username: "Slientsake"
+          committer_email: "1813214195@qq.com"
