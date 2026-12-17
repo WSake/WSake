@@ -64,7 +64,8 @@ Hi, I'm **Slientsake** 👋
 
 **🆕 最新文章**（每日自动同步自博客 [RSS](https://slientsake.github.io/atom.xml)）
 
-<!-- BLOG-POST-LIST:START -->- [大模型工程师能力地图与学习路线（2026 版）](https://slientsake.github.io/2026/12/18/llm-engineer-roadmap-2026/) <sub>2026-12-18</sub>
+<!-- BLOG-POST-LIST:START -->
+- [大模型工程师能力地图与学习路线（2026 版）](https://slientsake.github.io/2026/12/18/llm-engineer-roadmap-2026/) <sub>2026-12-18</sub>
 - [2026 年大模型技术年度盘点：从模型竞赛到系统竞赛](https://slientsake.github.io/2026/12/17/llm-2026-year-review/) <sub>2026-12-17</sub>
 - [Hello, World —— 博客 2.0 重新开张](https://slientsake.github.io/2026/12/16/hello-world/) <sub>2026-12-16</sub>
 - [Agent 评测：如何证明你的 Harness 真的变好了](https://slientsake.github.io/2026/12/15/agent-evals/) <sub>2026-12-15</sub>
@@ -72,6 +73,7 @@ Hi, I'm **Slientsake** 👋
 - [MCP 协议：给 Agent 装上标准化的手和脚](https://slientsake.github.io/2026/12/13/mcp-protocol/) <sub>2026-12-13</sub>
 - [工具设计：把 JSON Schema 写成模型会用好的说明书](https://slientsake.github.io/2026/12/12/tool-design/) <sub>2026-12-12</sub>
 - [上下文工程：让长任务里的 Agent 不失忆](https://slientsake.github.io/2026/12/11/context-engineering/) <sub>2026-12-11</sub>
+
 <!-- BLOG-POST-LIST:END -->
 
 ---
