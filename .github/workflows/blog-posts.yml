@@ -24,6 +24,7 @@ jobs:
           max_post_count: 8
           readme_path: ./README.md
           template: "- [$title]($url) <sub>$date</sub>$newline"
+          tag_post_pre_newline: true
           date_format: "yyyy-mm-dd"
           retry_count: 3
           retry_wait_time: 5
